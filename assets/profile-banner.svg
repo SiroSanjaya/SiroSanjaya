@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
+  <title id="title">Muhamad Sirojudin — Full-Stack Engineer</title>
+  <desc id="desc">A dark navy developer profile banner highlighting React.js, Node.js, and TypeScript.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#09111f"/>
+      <stop offset="55%" stop-color="#10213a"/>
+      <stop offset="100%" stop-color="#172d4c"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#5eead4"/>
+      <stop offset="100%" stop-color="#60a5fa"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#9bb6d5" stroke-opacity=".09" stroke-width="1"/>
+    </pattern>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="28"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="340" rx="26" fill="url(#bg)"/>
+  <rect width="1200" height="340" rx="26" fill="url(#grid)"/>
+  <circle cx="1000" cy="40" r="145" fill="#2563eb" opacity=".22" filter="url(#glow)"/>
+  <circle cx="1080" cy="300" r="140" fill="#14b8a6" opacity=".16" filter="url(#glow)"/>
+  <path d="M0 286C210 240 310 345 520 294S870 218 1200 270" fill="none" stroke="url(#accent)" stroke-opacity=".24" stroke-width="2"/>
+  <path d="M0 304C240 260 360 350 590 306S920 248 1200 292" fill="none" stroke="#93c5fd" stroke-opacity=".12" stroke-width="1"/>
+
+  <g transform="translate(76 72)">
+    <rect x="0" y="0" width="9" height="9" rx="2" fill="#5eead4"/>
+    <text x="24" y="10" fill="#9fb4ce" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="3">SOFTWARE ENGINEERING  /  PRODUCT BUILDING</text>
+    <text x="0" y="88" fill="#f8fafc" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="48" font-weight="800" letter-spacing="-1.5">MUHAMAD SIROJUDIN</text>
+    <text x="2" y="132" fill="url(#accent)" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="24" font-weight="800" letter-spacing="4">FULL-STACK ENGINEER</text>
+    <text x="2" y="174" fill="#cbd5e1" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="17">Building reliable web products from interface to API and data layer.</text>
+
+    <g transform="translate(0 212)" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="1.5">
+      <rect x="0" y="0" width="118" height="34" rx="17" fill="#132b45" stroke="#5eead4" stroke-opacity=".55"/>
+      <text x="59" y="22" fill="#ccfbf1" text-anchor="middle">REACT.JS</text>
+      <rect x="132" y="0" width="118" height="34" rx="17" fill="#132b45" stroke="#60a5fa" stroke-opacity=".6"/>
+      <text x="191" y="22" fill="#dbeafe" text-anchor="middle">NODE.JS</text>
+      <rect x="264" y="0" width="142" height="34" rx="17" fill="#132b45" stroke="#93c5fd" stroke-opacity=".55"/>
+      <text x="335" y="22" fill="#dbeafe" text-anchor="middle">TYPESCRIPT</text>
+    </g>
+  </g>
+
+  <g transform="translate(850 82)">
+    <rect x="0" y="0" width="274" height="174" rx="16" fill="#07101d" fill-opacity=".76" stroke="#7894b5" stroke-opacity=".32"/>
+    <path d="M0 42H274" stroke="#7894b5" stroke-opacity=".25"/>
+    <circle cx="20" cy="21" r="5" fill="#fb7185"/>
+    <circle cx="38" cy="21" r="5" fill="#fbbf24"/>
+    <circle cx="56" cy="21" r="5" fill="#5eead4"/>
+    <g font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="13">
+      <text x="22" y="76" fill="#94a3b8">const</text>
+      <text x="68" y="76" fill="#93c5fd">engineer</text>
+      <text x="143" y="76" fill="#cbd5e1">= {</text>
+      <text x="36" y="103" fill="#5eead4">build</text>
+      <text x="82" y="103" fill="#cbd5e1">:</text>
+      <text x="96" y="103" fill="#fcd34d">'products'</text>
+      <text x="36" y="130" fill="#5eead4">ship</text>
+      <text x="75" y="130" fill="#cbd5e1">:</text>
+      <text x="89" y="130" fill="#fcd34d">'reliable'</text>
+      <text x="22" y="157" fill="#cbd5e1">};</text>
+    </g>
+  </g>
+</svg>
