@@ -53,3 +53,17 @@ A Dependabot configuration file enables version-update scheduling. Dependabot al
 ## Screenshot assets
 
 Capture genuine screenshots from running applications and place them in `docs/screenshots/`. Use synthetic demo records and hide all personal data, credentials, API tokens, and private wallet information. Do not use AI-generated mock screens as evidence of actual application functionality.
+
+
+## Security follow-up actions
+
+These items require owner-side credential rotation or deliberate dependency upgrades; deleting files from the latest branch does not erase older Git commits.
+
+- **datakaryawan:** rotate the Laravel application key and any live Google OAuth, mail, or Redis credentials that were previously stored in the tracked `.env`. Re-deploy the new values through the hosting environment.
+- **JCup2026:** rotate the database password that was previously hardcoded in `config.php`. Configure `ADMIN_PASSWORD_HASH` in the hosting environment; admin login intentionally remains disabled until a valid password hash is supplied.
+- **Web3-NFT:** the current production dependency audit reported 102 vulnerabilities, including several critical findings. The audit remains visible in CI as an advisory report. Resolve the dependency tree through a reviewed upgrade plan rather than applying an unreviewed forced major-version update.
+- **History:** secret scanning passed on the latest verified commits for the repositories checked, but this does not prove historical credentials have been erased or rotated.
+
+## CI verification snapshot
+
+The active repositories have project-specific workflows for lint, tests, type checks, builds, PHP syntax, Solidity compilation, or Rust checks as applicable. Some legacy lint/format checks are currently advisory where existing technical debt is being tracked. A green CI result is not a security certification or a substitute for a production deployment review.
