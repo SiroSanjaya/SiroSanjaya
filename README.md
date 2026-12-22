@@ -4,9 +4,7 @@
   <img src="assets/profile-banner.svg" alt="Muhamad Sirojudin — Full-Stack Engineer specializing in React.js, Node.js, and TypeScript" width="100%" />
   <br/>
 
-  <a href="https://github.com/SiroSanjaya?tab=repositories">
-    <img src="https://img.shields.io/badge/Explore-My%20Repositories-1f2937?style=for-the-badge&logo=github" alt="Explore my repositories" />
-  </a>
+  <a href="https://sirosanjaya.lovable.app">Portfolio</a> · <a href="https://www.linkedin.com/in/muhamad-sirojudin">LinkedIn</a> · <a href="https://github.com/SiroSanjaya?tab=repositories">Repositories</a>
   <img src="https://img.shields.io/badge/Primary%20Stack-React%20%2B%20Node.js-0f766e?style=for-the-badge" alt="Primary stack: React and Node.js" />
   <img src="https://img.shields.io/badge/Focus-End--to--End%20Development-1d4ed8?style=for-the-badge" alt="Focus: End-to-end development" />
 </div>
@@ -75,6 +73,10 @@ An exploration of API key management as an on-chain Solana program, including pe
 - **Blockchain:** Solana Devnet.
 - **Program framework:** Anchor.
 - **Design focus:** verifiable permissions and key lifecycle management.
+
+## Architecture
+
+Explore the [project architecture diagrams](docs/architecture.md) for the featured applications.
 
 ## Engineering Interests
 
