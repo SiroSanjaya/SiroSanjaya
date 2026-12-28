@@ -1,101 +1,96 @@
 <!-- Profile README for github.com/SiroSanjaya -->
 
 <div align="center">
-  <img src="assets/profile-banner.svg" alt="Full-Stack Engineer specializing in React.js, Node.js, and TypeScript" width="100%" />
-  <br/>
-
-  <a href="https://sirosanjaya.lovable.app">Portfolio</a> · <a href="https://www.linkedin.com/in/muhamadsirojudin/">LinkedIn</a> · <a href="https://github.com/SiroSanjaya?tab=repositories">Repositories</a>
-  <img src="https://img.shields.io/badge/Primary%20Stack-React%20%2B%20Node.js-0f766e?style=for-the-badge" alt="Primary stack: React and Node.js" />
-  <img src="https://img.shields.io/badge/Focus-End--to--End%20Development-1d4ed8?style=for-the-badge" alt="Focus: End-to-end development" />
+  <h1>Muhamad Sirojudin</h1>
+  <p><strong>Full-Stack Software Engineer · Backend-leaning · Indonesia (UTC+7)</strong></p>
+  <p>
+    <a href="https://sirosanjaya.lovable.app">Portfolio</a> ·
+    <a href="https://www.linkedin.com/in/muhamad-sirojudin/">LinkedIn</a> ·
+    <a href="mailto:m.sirojudin220@gmail.com">Email</a>
+  </p>
+  <p><strong>TypeScript · Node.js · React · PostgreSQL · PHP</strong></p>
 </div>
 
 ---
 
-## About
+## Professional Summary
 
-I'm a **Full-Stack Engineer** focused on building web applications across the frontend, backend, and data layers. I enjoy turning product requirements into responsive interfaces, dependable APIs, and maintainable systems.
+I build and maintain business applications across frontend, backend, databases, and integrations. My experience includes factory-floor applications, HR systems, workflow automation, document generation, API integrations, and production support.
 
-My primary direction is the **React.js + Node.js ecosystem**, with experience across PHP/Laravel, relational databases, API integration, and cloud workflows.
+I have 4+ years of software development experience across full-time and freelance work. I am based in Indonesia (UTC+7) and open to remote opportunities that can hire in Indonesia.
 
-## Core Stack
+## Engineering Experience
 
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=react,nodejs,express,typescript,javascript,php,laravel,postgres,mysql,redis,docker,gcp,git,github" alt="React, Node.js, Express, TypeScript, JavaScript, PHP, Laravel, PostgreSQL, MySQL, Redis, Docker, Google Cloud, Git, and GitHub" />
-</div>
+- **Factory operations:** Owned the lifecycle of 17 factory-floor mobile applications using React Native/Expo and Java Android, including RFID/barcode scanning and real-time synchronization.
+- **HR technology:** Designed and deployed an HRMS/LMS/payroll platform supporting 600+ employees, using CodeIgniter 4 and PostgreSQL.
+- **Reusable services:** Built a configurable approval workflow engine and a centralized PDF generation service adopted across 40+ internal applications.
+- **Process automation:** Developed a General Affairs automation system associated with a reported 90% reduction in administrative overhead.
+- **Data and reliability:** Migrated a Fixed Asset module from SQL Server to PostgreSQL and optimized stored procedures that caused cross-application blocking and timeouts.
+- **Quality engineering:** At eFishery, worked on pre-release quality checks, API testing, and release reliability.
 
-| Engineering Area | Technologies |
+*Work examples describe professional experience. Employer-owned source code, data, and internal architecture are not published here.*
+
+## Core Technologies
+
+| Area | Technologies |
 | --- | --- |
-| **Frontend** | React.js, TypeScript, JavaScript, HTML, CSS |
-| **Backend & APIs** | Node.js, Express.js, PHP, Laravel, RESTful APIs |
-| **Data** | PostgreSQL, MySQL, MariaDB, Redis |
-| **Cloud & Delivery** | Google Cloud Platform, Docker, Git, GitHub |
+| Backend | Node.js, Express, TypeScript, PHP, Laravel, CodeIgniter |
+| Frontend | React, Next.js, JavaScript, TypeScript, Tailwind CSS |
+| Mobile | React Native/Expo, Java Android |
+| Data | PostgreSQL, MySQL, SQL Server, Firebird, Redis |
+| APIs & integrations | REST APIs, webhooks, ERP/WMS, RFID/barcode |
+| Delivery | Docker, GitHub Actions, GitLab CI/CD, GCP |
+| Applied AI | OpenAI, Gemini, Claude APIs, local LLM integration, SSE streaming |
 
-## Featured Projects
+## Selected Projects
 
-### 1. CV Optimizer — AI-Assisted Career Workspace
+### 1. CV Optimizer — AI-assisted job-search workspace
+[Repository](https://github.com/SiroSanjaya/cv-optimizer) · [Live application](https://cv-optimizer-jet.vercel.app)
 
-[**Repository →**](https://github.com/SiroSanjaya/cv-optimizer)
+A role-specific CV and interview preparation workspace with application tracking.
 
-A full-stack career workspace for tailoring CVs to job descriptions, practicing interviews, exploring job listings, and tracking applications.
+- React, TypeScript, Vite, Node.js, Express
+- PostgreSQL, Prisma, Redis, BullMQ
+- Gemini integration
+- Docker Compose, automated backend tests, frontend lint/build checks
 
-- **Frontend:** React, TypeScript, Vite.
-- **Backend:** Node.js, Express, TypeScript.
-- **Data & jobs:** PostgreSQL, Prisma, Redis, BullMQ.
-- **AI integration:** Google Gemini.
-- **Engineering:** Docker Compose, backend automated tests, and frontend lint/build checks.
+**Status:** Portfolio project. The repository documents deployment and production-readiness limitations; review the README before using it as a production service.
 
-### 2. Airline Voucher Seat Assignment — Full-Stack Application
+### 2. CareMatch — Caregiver matching and booking prototype
+[Repository](https://github.com/SiroSanjaya/caregiversproject)
 
-[**Repository →**](https://github.com/SiroSanjaya/TS-Go-Assessment-Test)
+A backend-focused prototype for caregiver availability, matching, and booking workflows.
 
-A web application that generates unique seat assignments for airline voucher campaigns, validates aircraft seat layouts, and stores assignments to prevent duplicates for the same flight and date.
+- Node.js, MongoDB
+- AWS Lambda, SQS, EventBridge architecture
+- Matching and scheduling tests
 
-- **Frontend:** React, Vite, TypeScript, Tailwind CSS.
-- **Backend:** Node.js, Express, TypeScript.
-- **Database & runtime:** SQLite, Docker Compose.
+**Status:** Prototype. AWS resources and production event-source configuration must be provisioned and verified before production use.
 
-### 3. SolDev Labs — Solana Developer Learning Platform
+### 3. Airline Voucher Seat Assignment
+[Repository](https://github.com/SiroSanjaya/TS-Go-Assessment-Test)
 
-[**Repository →**](https://github.com/SiroSanjaya/soldevlabs) · [**Live Demo →**](https://soldevlabs.lovable.app)
+A full-stack application that validates aircraft seat layouts and generates unique voucher seat assignments.
 
-An interactive learning platform for Solana developers, featuring coding challenges, gamified progression, wallet integration, and on-chain credentials.
+- React, TypeScript, Tailwind CSS
+- Node.js, Express
+- SQLite, Docker Compose
 
-- **Frontend:** React 18, TypeScript, Vite.
-- **Web3:** Solana, Anchor, wallet adapters.
-- **Learning experience:** Monaco Editor, multilingual interface, and interactive courses.
+### Additional Product Work
 
-### 4. SolKey — On-Chain API Key Management
+- [Framefolk](https://github.com/SiroSanjaya/Framefolk) — React/Remotion video-editing prototype with AI-assisted story, voice, and asset workflows. The README documents current local middleware and production limitations.
 
-[**Repository →**](https://github.com/SiroSanjaya/key-guardian-guard) · [**Live Demo →**](https://soldevkey.lovable.app)
+## Engineering Focus
 
-An exploration of API key management as an on-chain Solana program, including permissions, usage tracking, rate limits, and revocation.
+- Designing maintainable APIs and database-backed services
+- Building reliable asynchronous and workflow-driven systems
+- Improving testing, deployment, and operational visibility
+- Integrating AI capabilities into existing software products
+- Owning features from requirements through delivery and maintenance
 
-- **Blockchain:** Solana Devnet.
-- **Program framework:** Anchor.
-- **Design focus:** verifiable permissions and key lifecycle management.
+## Contact
 
-## Architecture
+- Email: m.sirojudin220@gmail.com
+- LinkedIn: https://www.linkedin.com/in/muhamad-sirojudin/
+- Portfolio: https://sirosanjaya.lovable.app
 
-Explore the [project architecture diagrams](docs/architecture.md) for the featured applications.
-
-## Engineering Interests
-
-- Building end-to-end products with **React.js, Node.js, and TypeScript**.
-- Designing maintainable REST APIs and database-backed services.
-- Improving application reliability, testing, and developer experience.
-- Exploring cloud infrastructure and emerging application architectures.
-
-## GitHub Activity
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=SiroSanjaya&show_icons=true&hide_border=true&rank_icon=github&theme=transparent" alt="GitHub stats for SiroSanjaya" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SiroSanjaya&layout=compact&hide_border=true&langs_count=8&theme=transparent" alt="Most used languages on GitHub" />
-</div>
-
----
-
-<div align="center">
-  <strong>Build thoughtfully. Ship reliably. Keep learning.</strong>
-  <br/>
-  <sub>Open to connecting with engineers, builders, and teams working on meaningful products.</sub>
-</div>
