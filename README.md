@@ -1,14 +1,18 @@
 <!-- Profile README for github.com/SiroSanjaya -->
 
 <div align="center">
-  <h1>Muhamad Sirojudin</h1>
-  <p><strong>Full-Stack Software Engineer · Backend-leaning · Indonesia (UTC+7)</strong></p>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2c7a9b&height=180&section=header&text=Muhamad%20Sirojudin&fontColor=ffffff&fontSize=42&fontAlignY=35" alt="Muhamad Sirojudin" width="100%" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=2C7A9B&center=true&vCenter=true&width=600&lines=Full-Stack+Software+Engineer;Backend-leaning+%E2%80%A2+UTC%2B7;Factory+apps%2C+HR+systems%2C+integrations" alt="Full-Stack Software Engineer, backend-leaning, UTC+7" />
   <p>
-    <a href="https://sirosanjaya.lovable.app">Portfolio</a> ·
-    <a href="https://www.linkedin.com/in/muhamad-sirojudin/">LinkedIn</a> ·
-    <a href="mailto:m.sirojudin220@gmail.com">Email</a>
+    <a href="https://sirosanjaya.lovable.app"><img src="https://img.shields.io/badge/Portfolio-2C7A9B?style=for-the-badge" alt="Portfolio" /></a>
+    <a href="https://www.linkedin.com/in/muhamad-sirojudin/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
+    <a href="mailto:m.sirojudin220@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   </p>
-  <p><strong>TypeScript · Node.js · React · PostgreSQL · PHP</strong></p>
+
+| 4+ years | 17 mobile apps | 600+ employees | 40+ internal apps |
+| :---: | :---: | :---: | :---: |
+| software development | factory floor | on the HR platform | using shared services |
+
 </div>
 
 ---
@@ -50,6 +54,30 @@ I have 4+ years of software development experience across full-time and freelanc
 | APIs & integrations | REST APIs, webhooks, ERP/WMS, RFID/barcode |
 | Delivery | Docker, GitHub Actions, GitLab CI/CD, GCP |
 | Applied AI | OpenAI, Gemini, Claude APIs, local LLM integration, SSE streaming |
+
+## How I Typically Build
+
+A simplified, generic view of the kind of systems I work on.
+
+```mermaid
+flowchart LR
+  subgraph Clients
+    W[Web apps<br/>React / Next.js]
+    M[Mobile apps<br/>React Native / Java]
+  end
+  subgraph Backend
+    A[REST APIs<br/>Node.js / PHP]
+    F[Approval workflow]
+    P[PDF generation]
+  end
+  D[(PostgreSQL / SQL Server<br/>Firebird / MySQL)]
+  W --> A
+  M -->|RFID / barcode data| A
+  A --> F
+  A --> P
+  A --> D
+  F --> D
+```
 
 ## Selected Projects
 
@@ -97,8 +125,17 @@ A full-stack application that validates aircraft seat layouts and generates uniq
 - Integrating AI capabilities into existing software products
 - Owning features from requirements through delivery and maintenance
 
+## GitHub Activity
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=SiroSanjaya&theme=github-compact&hide_border=true" alt="GitHub contribution graph" width="100%" />
+  <img src="https://streak-stats.demolab.com?user=SiroSanjaya&hide_border=true" alt="GitHub streak" />
+</div>
+
 ## Contact
 
 - Email: m.sirojudin220@gmail.com
 - LinkedIn: https://www.linkedin.com/in/muhamad-sirojudin/
 - Portfolio: https://sirosanjaya.lovable.app
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2c7a9b&height=100&section=footer" alt="" width="100%" />
