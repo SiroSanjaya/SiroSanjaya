@@ -8,12 +8,7 @@
     <a href="https://www.linkedin.com/in/muhamad-sirojudin/">LinkedIn</a> ·
     <a href="mailto:m.sirojudin220@gmail.com">Email</a>
   </p>
-  <p>
-    <img src="https://skillicons.dev/icons?i=ts,js,nodejs,express,php,laravel,react,nextjs,tailwind&perline=9" alt="TypeScript, JavaScript, Node.js, Express, PHP, Laravel, React, Next.js, Tailwind CSS" />
-  </p>
-  <p>
-    <img src="https://skillicons.dev/icons?i=java,androidstudio,postgres,mysql,redis,docker,githubactions,gitlab,gcp&perline=9" alt="Java, Android Studio, PostgreSQL, MySQL, Redis, Docker, GitHub Actions, GitLab, GCP" />
-  </p>
+  <p><strong>TypeScript · Node.js · React · PostgreSQL · PHP</strong></p>
 </div>
 
 ---
@@ -36,6 +31,15 @@ I have 4+ years of software development experience across full-time and freelanc
 *Work examples describe professional experience. Employer-owned source code, data, and internal architecture are not published here.*
 
 ## Core Technologies
+
+<div align="center">
+  <p>
+    <img src="https://skillicons.dev/icons?i=ts,js,nodejs,express,php,laravel,react,nextjs,tailwind&perline=9" alt="TypeScript, JavaScript, Node.js, Express, PHP, Laravel, React, Next.js, Tailwind CSS" />
+  </p>
+  <p>
+    <img src="https://skillicons.dev/icons?i=java,androidstudio,postgres,mysql,redis,docker,githubactions,gitlab,gcp&perline=9" alt="Java, Android Studio, PostgreSQL, MySQL, Redis, Docker, GitHub Actions, GitLab, GCP" />
+  </p>
+</div>
 
 | Area | Technologies |
 | --- | --- |
