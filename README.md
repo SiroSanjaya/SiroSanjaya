@@ -57,26 +57,58 @@ I have 4+ years of software development experience across full-time and freelanc
 
 ## How I Typically Build
 
-A simplified, generic view of the kind of systems I work on.
+A generic reference view combining patterns from my work and projects. It does not depict any single production system.
 
 ```mermaid
-flowchart LR
-  subgraph Clients
-    W[Web apps<br/>React / Next.js]
-    M[Mobile apps<br/>React Native / Java]
+flowchart TB
+  subgraph C[Client Layer]
+    W[Web Apps<br/>React / Next.js]
+    M[Mobile Apps<br/>React Native / Java Android]
+    H[RFID / Barcode<br/>Scanners]
   end
-  subgraph Backend
-    A[REST APIs<br/>Node.js / PHP]
-    F[Approval workflow]
-    P[PDF generation]
+
+  subgraph API[API Layer]
+    G[REST APIs<br/>Node.js / PHP]
   end
-  D[(PostgreSQL / SQL Server<br/>Firebird / MySQL)]
-  W --> A
-  M -->|RFID / barcode data| A
-  A --> F
-  A --> P
-  A --> D
-  F --> D
+
+  subgraph S[Domain and Shared Services]
+    B[Business Modules<br/>HR / Operations]
+    WF[Approval Workflow<br/>Engine]
+    PDF[Centralized PDF<br/>Service]
+    AI[AI Integration<br/>LLM APIs / Local LLM]
+  end
+
+  subgraph ASYNC[Async Processing]
+    Q[[Job Queue<br/>Redis / BullMQ]]
+    WK[Workers]
+  end
+
+  subgraph DATA[Data Layer]
+    DB[(PostgreSQL / MySQL<br/>SQL Server / Firebird)]
+  end
+
+  EXT[External Systems<br/>ERP / WMS / Webhooks]
+
+  H --> M
+  W -->|HTTPS| G
+  M -->|HTTPS and sync| G
+  G --> B
+  B --> WF
+  B --> PDF
+  B --> AI
+  B -->|long-running jobs| Q
+  Q --> WK
+  B <--> EXT
+  B --> DB
+  WF --> DB
+  WK --> DB
+
+  subgraph DEL[Delivery]
+    direction LR
+    GIT[Git] --> CI[CI/CD<br/>GitHub Actions / GitLab] --> DK[Docker] --> ENV[Staging / Production]
+  end
+
+  DATA ~~~ DEL
 ```
 
 ## Selected Projects
