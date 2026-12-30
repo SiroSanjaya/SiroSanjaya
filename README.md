@@ -8,7 +8,12 @@
     <a href="https://www.linkedin.com/in/muhamad-sirojudin/">LinkedIn</a> ·
     <a href="mailto:m.sirojudin220@gmail.com">Email</a>
   </p>
-  <p><strong>TypeScript · Node.js · React · PostgreSQL · PHP</strong></p>
+  <p>
+    <img src="https://skillicons.dev/icons?i=ts,js,nodejs,express,php,laravel,react,nextjs,tailwind&perline=9" alt="TypeScript, JavaScript, Node.js, Express, PHP, Laravel, React, Next.js, Tailwind CSS" />
+  </p>
+  <p>
+    <img src="https://skillicons.dev/icons?i=java,androidstudio,postgres,mysql,redis,docker,githubactions,gitlab,gcp&perline=9" alt="Java, Android Studio, PostgreSQL, MySQL, Redis, Docker, GitHub Actions, GitLab, GCP" />
+  </p>
 </div>
 
 ---
@@ -93,4 +98,3 @@ A full-stack application that validates aircraft seat layouts and generates uniq
 - Email: m.sirojudin220@gmail.com
 - LinkedIn: https://www.linkedin.com/in/muhamad-sirojudin/
 - Portfolio: https://sirosanjaya.lovable.app
-
